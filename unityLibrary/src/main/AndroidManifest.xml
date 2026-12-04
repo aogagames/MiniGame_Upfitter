@@ -33,7 +33,7 @@
     <meta-data android:name="rendering_mode" android:value="0" />
     <meta-data android:name="display_rate" android:value="0" />
     <meta-data android:name="color_Space" android:value="1" />
-    <meta-data android:name="MRCsupport" android:value="0" />
+    <meta-data android:name="MRCsupport" android:value="1" />
     <meta-data android:name="pvr.LateLatching" android:value="0" />
     <meta-data android:name="pvr.LateLatchingDebug" android:value="0" />
     <meta-data android:name="pvr.app.splash" android:value="0" />
